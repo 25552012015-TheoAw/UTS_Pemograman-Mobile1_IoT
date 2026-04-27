@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">IoT</string>
+    <string name="enter_security_key">Enter Security Key</string>
+    <string name="authorize_access">AUTHORIZE ACCESS</string>
+    <string name="todo">TODO</string>
+    <string name="neogate_access">NEOGATE ACCESS</string>
+    <string name="none">none</string>
+</resources>
